@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LogisticaDaatos/LogisticaDaatos.csproj" Id="86864cfc-ef9c-479d-9a5e-a522df4d31af" />
+  <Project Path="LogisticaDeEventos1/LogisticaDeEventos1.csproj" Id="aa104ea9-6a21-48af-a311-f835af3f2967" />
+  <Project Path="LogisticaEntidad/LogisticaEntidad.csproj" Id="f7256ac9-84a1-4954-970f-6b1866248c8e" />
+</Solution>
